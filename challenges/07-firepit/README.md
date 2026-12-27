@@ -17,5 +17,5 @@ XLAYER_RPC_URL=https://rpc.xlayer.tech
 Then:
 
 ```
-python alpha.py check 06
+python alpha.py check 07
 ```

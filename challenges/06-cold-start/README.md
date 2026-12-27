@@ -22,5 +22,5 @@ ROBINHOOD_RPC_URL=...
 Then:
 
 ```
-python alpha.py check 05
+python alpha.py check 06
 ```

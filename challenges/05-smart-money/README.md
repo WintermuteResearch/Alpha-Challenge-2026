@@ -20,7 +20,7 @@ company = ...        # the company behind 0x4c2c...00B8
 Then:
 
 ```
-python alpha.py check 08
+python alpha.py check 05
 ```
 
 Answers are case-insensitive. Three of the answers are two words.

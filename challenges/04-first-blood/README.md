@@ -12,7 +12,7 @@ trading_possible = ...
 Then:
 
 ```
-python alpha.py check 07
+python alpha.py check 04
 ```
 
 Paste the transaction signature as the explorer shows it; case does not matter.
